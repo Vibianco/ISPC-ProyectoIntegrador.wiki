@@ -4,6 +4,8 @@ Se decide el diseño a llevar a cabo en el SPA y sus respectivos módulos.
 
 Se acuerda la versión de Angular a utilizar: v18.15.0, y la utilización de Typescript.
 
+Se analizan campos a tener en cuenta para la estructuración de la base de datos.
+
 Se separará el trabajo en ramas: main, develop, y una rama por cada desarrollador, con la nomenclatura desarrolladorNombre.
 
 Se reparten tareas a realizar a lo largo del Sprint 1:
