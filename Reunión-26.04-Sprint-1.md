@@ -5,3 +5,4 @@ Se separará el trabajo en ramas: main, develop, y una rama por cada desarrollad
 Se reparten tareas a realizar a lo largo del Sprint 1:
 * Frontend: Braian - Danna - María
 * Backend: Viviana - Pablo
+Se decide que la fecha límite para finalizarlas sea el 04/05.
