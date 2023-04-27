@@ -2,7 +2,7 @@ Se decide reestructurar las carpetas del repositorio, separando el proyecto actu
 
 Se decide el diseño a llevar a cabo en el SPA y sus respectivos módulos.
 
-Se acuerda la versión de Angular a utilizar: v18.15.0.
+Se acuerda la versión de Angular a utilizar: v18.15.0, y la utilización de Typescript.
 
 Se separará el trabajo en ramas: main, develop, y una rama por cada desarrollador, con la nomenclatura desarrolladorNombre.
 
