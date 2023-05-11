@@ -18,4 +18,5 @@ Dividimos las tareas:
 * Pablo y Vivi: Backend
 * Danna,Braian y Maria: Frontend
 > Fecha de próxima reunión: Miércoles 17 - 22hs
+
 > Fecha de entrega: 20.05.23
