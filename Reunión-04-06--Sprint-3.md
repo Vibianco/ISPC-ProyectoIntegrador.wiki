@@ -1,4 +1,4 @@
-En este srint 3 se logra realizar los siguientes requerimientos del producto:
+En este sprint 3 se logra realizar los siguientes requerimientos del producto:
 
 
 Frontend:
