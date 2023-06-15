@@ -7,6 +7,7 @@ Revisamos el estado del trabajo para el presente sprint:
 * Se revisa material de apoyo y de investigación.
 
 * Se chequea que es necesario:
+
 ** Añadir opción de Logout en el Frontend
 ** Realizar el video presentación
 ** Actualizar la documentación
